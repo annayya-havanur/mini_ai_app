@@ -1,0 +1,60 @@
+name: mini_ai_chat
+description: "A mini ChatGPT-style chat application with Firebase Auth and Firestore."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+
+  # Auth providers
+  google_sign_in: ^6.2.1
+  sign_in_with_apple: ^6.1.4
+  crypto: ^3.0.3
+
+  # State management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # DI
+  get_it: ^8.0.2
+
+  # Navigation
+  go_router: ^14.3.0
+
+  # Env / Storage
+  flutter_dotenv: ^5.2.1
+  shared_preferences: ^2.3.2
+
+  # Network
+  http: ^1.2.2
+  connectivity_plus: ^6.0.3
+
+  # Functional
+  dartz: ^0.10.1
+
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.5.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  bloc_test: ^9.1.7
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
